@@ -1,7 +1,7 @@
 abstract final class AppConstants {
   static const appName = 'Campus Lost & Found';
 
-  // TODO: Replace with the confirmed campus email domain before release.
+  // NOTE: Replace with the confirmed campus email domain before release.
   static const allowedEmailDomain = 'campus.edu';
 
   static const maxPhotosPerItem = 3;

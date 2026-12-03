@@ -1,10 +1,11 @@
 import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:campus_lost_found/features/auth/application/auth_providers.dart';
+import 'package:campus_lost_found/features/auth/presentation/sign_in_screen.dart';
 
 abstract final class AppRoutes {
   static const splash = '/splash';
@@ -62,14 +63,14 @@ final goRouterProvider = Provider<GoRouter>((ref) {
       return null;
     },
     routes: [
-      // Placeholder screens. Step 4 replaces each with the real design.
+      // Placeholder screens. Later steps replace each with the real design.
       GoRoute(
         path: AppRoutes.splash,
         builder: (context, state) => const _PlaceholderScreen(title: 'Splash'),
       ),
       GoRoute(
         path: AppRoutes.signIn,
-        builder: (context, state) => const _PlaceholderScreen(title: 'Sign In'),
+        builder: (context, state) => const SignInScreen(),
       ),
       GoRoute(
         path: AppRoutes.signUp,
